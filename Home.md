@@ -7,6 +7,7 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 * [Breve descripción sobre mí](https://github.com/raquelgalan/LTAW-Practicas/wiki#breve-descripción-sobre-mí)
   * [Breve CV](https://github.com/raquelgalan/LTAW-Practicas/wiki#breve-cv)
 * [Description técnica de mi equipo](https://github.com/raquelgalan/LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
+* [Frases inspiradoras](https://github.com/raquelgalan/LTAW-Practicas/wiki#frases-inspiradoras)
 * [Autora](https://github.com/raquelgalan/LTAW-Practicas/wiki#autora)
 * [Enlaces importantes](https://github.com/raquelgalan/LTAW-Practicas/wiki#enlaces-importantes-para-la-realización-de-las-prácticas)
 * [Licencia](https://github.com/raquelgalan/LTAW-Practicas/wiki#licencia)
@@ -46,7 +47,7 @@ Si quieres saber más de mí: [Raquel Galán](https://www.linkedin.com/in/raquel
 
 [Raquel Galán Montes](https://github.com/raquelgalan)
 
-![Con mi hermana](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
+![sister](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
 
 # Enlaces importantes para la realización de las prácticas
 1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/LTAW/wiki)
