@@ -1,7 +1,8 @@
-Situar aquí enlace a la página principal.
+Página principal.
 
 ## Documentación:
 
+* Práctica 0
 * Práctica 1
 * Práctica 2
 * Práctica 3
