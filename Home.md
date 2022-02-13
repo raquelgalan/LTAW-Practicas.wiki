@@ -1,13 +1,21 @@
-Welcome to the LTAW-Practicas wiki by Raquel!
+Welcome to the LTAW-Practicas wiki by Raquel!  
+
+# Portada
+![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/portada.png)
+
+# Índice de contenido:
+* [Breve CV](https://github.com/raquelgalan/LTAW-Practicas/wiki#breve-cv)
+* [Description técnica de mi equipo](https://github.com/raquelgalan/LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
+* [Autora](https://github.com/raquelgalan/LTAW-Practicas/wiki#autora)
+* [Enlaces importantes](https://github.com/raquelgalan/LTAW-Practicas/wiki#enlaces-importantes-para-la-realización-de-las-prácticas)
+* [Licencia](https://github.com/raquelgalan/LTAW-Practicas/wiki#licencia)
 
 
-# Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-# Índice de contenido: Enlaces a las diferentes secciones de la página principal
-# Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-# Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-# Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-# Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-# Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+# Breve CV
+# Descripción técnica de mi equipo
+# Autora
+# Enlaces importantes
+# Licencia
 
 La página principal deberá incluir los siguientes elementos de Markdown:
 
