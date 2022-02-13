@@ -87,7 +87,7 @@ Aquí hay información sobre [los enlaces](#Enlaces) en markdwon
 
 ## Imágenes
 ### Imagen en fichero local
-![](Logo-urjc.png)
+![](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/Logo-urjc.png)
 
 ### Imagen en URL
 ![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
