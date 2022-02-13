@@ -13,8 +13,8 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 
 # Breve descripción sobre mí
 Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Tengo una hermana humana y una hermana perruna. Me encanta viajar, la fotografía y por supuesto, el gran universo de la tecnología.
-![Con mi hermana humana](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/sister.png)
-![Con mi hermana perruna](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/Luna.png) 
+![Con mi hermana humana](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/sister.jpg)
+![Con mi hermana perruna](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/Luna.jpg) 
 
 ## Breve CV
 
