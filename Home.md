@@ -40,11 +40,29 @@ Si quieres saber más de mí: [Raquel Galán](https://www.linkedin.com/in/raquel
 |  **Hardware** |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8Gb | 
 
 
+# Autora
+
+[Raquel Galán Montes](https://github.com/raquelgalan)
+
+![Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
+
+# Enlaces importantes para la realización de las prácticas
+1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+2. [_Visual Studio Code_](https://code.visualstudio.com)
+3. [_Markdown_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
+
+# Licencia
+
+![Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
+
+
+
+
 La página principal deberá incluir los siguientes elementos de Markdown:
 
-* Listas de items
-* Encabezados al menos a 2 niveles
-* Imágenes
-* Enlaces
-* Texto en negrita y en cursiva
-* Al menos una tabla
+* Listas de items V
+* Encabezados al menos a 2 niveles V
+* Imágenes V
+* Enlaces V
+* Texto en negrita y en cursiva V
+* Al menos una tabla V
