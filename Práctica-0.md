@@ -2,6 +2,24 @@
 ![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/p0.png)
 
 # Índice de contenidos
+* [Markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki#markdown)
+  * [Encabezados](https://github.com/raquelgalan/LTAW-Practicas/wiki##encabezados)
+  * Texto y saltos de línea
+  * Listas
+  * Resaltado de texto
+  * Código
+  * Enlaces internos y externos
+  * Imágenes
+  * Citas
+  * Tablas
+  * Generar un fichero PDF a partir de markdown
+
+# Markdown
+
+
+## Encabezados
+
+
 
 # Autora
 
