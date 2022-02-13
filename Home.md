@@ -41,13 +41,14 @@ Si quieres saber más de mí aquí tenéis mi linkedin: [Raquel Galán Montes](h
 |  **Hardware** |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8Gb | 
 
 # Frases inspiradoras
-> **La vida es como una cámara** ENFÓCATE solo en lo que es importante *captura los buenos momentos* saca de lo negativo un aprendizaje revelado *y si las cosas no salen como esperabas* **intenta una nueva TOMA** 
+> **La vida es como una cámara** ENFÓCATE solo en lo que es importante *captura los buenos momentos* saca de lo negativo un aprendizaje revelado *y si las cosas no salen como esperabas* **intenta una nueva TOMA**  
+> Apunta a la **Luna**, incluso si fallas aterrizarás entre las *estrellas*. Del coach de Les Brown
 
 # Autora
 
 Otros trabajos: [Raquel Galán Montes](https://github.com/raquelgalan)
 
-![sister](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
+![sister](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.png)
 
 # Enlaces importantes para la realización de las prácticas
 1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/LTAW/wiki)
