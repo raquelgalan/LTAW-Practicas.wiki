@@ -2,6 +2,7 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 
 Prueba de edición:
 **Este texto se pone en negrita**
+![](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif)
 
 # Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 # Índice de contenido: Enlaces a las diferentes secciones de la página principal
