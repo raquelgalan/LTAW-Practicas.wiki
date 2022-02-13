@@ -4,15 +4,15 @@
 # Índice de contenidos
 * [Markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#markdown)
   * [Encabezados](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#encabezados)
-  * [Texto y Saltos de Línea](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#texto)
+  * [Texto y Saltos de Línea](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#texto-y-Saltos-de-línea)
   * [Listas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#listas)
-  * [Resaltado de texto](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#resalta)
-  * [Código](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#codigo)
-  * [Enlaces internos y externos](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#enlaces)
-  * [Imágenes](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#imagenes)
+  * [Resaltado de texto](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#resaltado-de-texto)
+  * [Código](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#código)
+  * [Enlaces internos y externos](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#enlaces-internos-y-externos)
+  * [Imágenes](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#imágenes)
   * [Citas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#citas)
   * [Tablas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#tablas)
-  * [Generar un fichero PDF a partir de markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#Generar)
+  * [Generar un fichero PDF a partir de markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#Generar-un-fichero-PDF-a-partir-de-markdown)
 
 # Markdown
 
@@ -22,6 +22,8 @@
 ## Texto y Saltos de Línea
 
 ## Listas
+
+## Resaltado de texto
 
 ## Código
 
