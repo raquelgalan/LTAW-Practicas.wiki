@@ -1,4 +1,4 @@
-# Práctica 2
+# Portada
 
 ![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P2/wiki/p2.png)
 
