@@ -13,14 +13,14 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 
 # Breve descripción sobre mí
 Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Tengo una hermana humana y una hermana perruna. Me encanta viajar, la fotografía y por supuesto, el gran universo de la tecnología.  
-Aquí está mi hermana perruna:  
+**Aquí está mi hermana perruna:**  
 ![Luna](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/Luna.jpg) 
 
 ## Breve CV
 
-Este es mi [link](https://www.linkedin.com/in/raquel-galán-montes/) de linkedin.
+Si quieres saber más de mí: [Raquel Galán](https://www.linkedin.com/in/raquel-galán-montes/)
 
-## Lenguajes de Programación:
+### Lenguajes de Programación:
 * Ada
 * Python en GitHub
 * Picky
@@ -37,7 +37,7 @@ Este es mi [link](https://www.linkedin.com/in/raquel-galán-montes/) de linkedin
 
 |         | Procesador | Sistema Operativo| RAM |
 |---------|-------|------|------|
-|  **Hardware** |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8GHz | 
+|  **Hardware** |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8Gb | 
 
 
 La página principal deberá incluir los siguientes elementos de Markdown:
