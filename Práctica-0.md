@@ -3,21 +3,35 @@
 
 # Índice de contenidos
 * [Markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#markdown)
-  * [Encabezados](https://github.com/raquelgalan/LTAW-Practicas/wikiPráctica-0##encabezados)
-  * Texto y saltos de línea
-  * Listas
-  * Resaltado de texto
-  * Código
-  * Enlaces internos y externos
-  * Imágenes
-  * Citas
-  * Tablas
-  * Generar un fichero PDF a partir de markdown
+  * [Encabezados](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0##encabezados)
+  * [Texto y Saltos de Línea](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#textoysaltosdelinea)
+  * [Listas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#listas)
+  * [Resaltado de texto](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#resaltadodetexto)
+  * [Código](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#codigo)
+  * [Enlaces internos y externos](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#enlacesinternyextern)
+  * [Imágenes](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#imagenes)
+  * [Citas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#citas)
+  * [Tablas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#tablas)
+  * [Generar un fichero PDF a partir de markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#pdf)
 
 # Markdown
 
 
 ## Encabezados
+
+## Texto y Saltos de Línea
+
+## Código
+
+## Enlaces internos y externos
+
+## Imágenes
+
+## Citas
+
+## Tablas
+
+## Generar un fichero PDF a partir de markdown
 
 
 
