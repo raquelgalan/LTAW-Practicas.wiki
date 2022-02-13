@@ -3,8 +3,8 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 # Portada
 ![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/portada.png)
 
-# Índice de contenido:  
-* [Breve descripción sobre mí](https://github.com/raquelgalan/LTAW-Practicas/wiki#breve-descripción-sobre-mí)
+# Índice de contenido  
+* [Descripción sobre mí](https://github.com/raquelgalan/LTAW-Practicas/wiki#descripción-sobre-mí)
   * [Breve CV](https://github.com/raquelgalan/LTAW-Practicas/wiki#breve-cv)
 * [Description técnica de mi equipo](https://github.com/raquelgalan/LTAW-Practicas/wiki#descripción-técnica-de-mi-equipo)
 * [Frases inspiradoras](https://github.com/raquelgalan/LTAW-Practicas/wiki#frases-inspiradoras)
@@ -12,7 +12,7 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 * [Enlaces importantes](https://github.com/raquelgalan/LTAW-Practicas/wiki#enlaces-importantes-para-la-realización-de-las-prácticas)
 * [Licencia](https://github.com/raquelgalan/LTAW-Practicas/wiki#licencia)
 
-# Breve descripción sobre mí
+# Descripción sobre mí
 Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Tengo una hermana humana y una hermana perruna. Me encanta viajar, la fotografía y por supuesto, el gran universo de la tecnología.  
 **Aquí está mi hermana perruna:**  
 ![Luna](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/Luna.jpg) 
