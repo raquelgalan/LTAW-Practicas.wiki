@@ -2,8 +2,8 @@
 ![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/p0.png)
 
 # Índice de contenidos
-* [Markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki#markdown)
-  * [Encabezados](https://github.com/raquelgalan/LTAW-Practicas/wiki##encabezados)
+* [Markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#markdown)
+  * [Encabezados](https://github.com/raquelgalan/LTAW-Practicas/wikiPráctica-0##encabezados)
   * Texto y saltos de línea
   * Listas
   * Resaltado de texto
