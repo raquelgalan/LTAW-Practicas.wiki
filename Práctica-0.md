@@ -15,7 +15,7 @@
   * [Generar un fichero PDF a partir de markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#generar-un-fichero-PDF-a-partir-de-markdown)
 
 # Markdown
-**Markdown** nació como herramienta de conversión de texto plano a HTML. Esta herramienta fue creada en 2004 por *John Gruber*, y se distribuye de manera gratuita bajo una licencia *BSD*.
+**Markdown** nació como herramienta de conversión de texto plano a HTML. Esta herramienta fue creada en 2004 por *John Gruber*, y se distribuye de manera gratuita bajo una licencia *BSD*.  
 **Markdown** es un lenguaje de sintáxis muy ligera y sencilla,mantiene un diseño legible, lo que hace que se aprenda MUY RÁPIDAMENTE. Por lo que es muy popular.
 
 ## Encabezados
