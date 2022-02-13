@@ -11,18 +11,10 @@ Welcome to the LTAW-Practicas wiki by Raquel!
 * [Enlaces importantes](https://github.com/raquelgalan/LTAW-Practicas/wiki#enlaces-importantes-para-la-realización-de-las-prácticas)
 * [Licencia](https://github.com/raquelgalan/LTAW-Practicas/wiki#licencia)
 
-
-# Breve descripción sobre mí
-## Breve CV
-# Descripción técnica de mi equipo
-# Autora
-# Enlaces importantes
-# Licencia
-
 # Breve descripción sobre mí
 Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Tengo una hermana humana y una hermana perruna. Me encanta viajar, la fotografía y por supuesto, el gran universo de la tecnología.
 
-# Breve CV
+## Breve CV
 
 Este es mi [link](https://www.linkedin.com/in/raquel-galán-montes/) de linkedin.
 
