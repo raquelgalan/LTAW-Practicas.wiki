@@ -12,7 +12,7 @@
   * [Imágenes](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#imágenes)
   * [Citas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#citas)
   * [Tablas](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#tablas)
-  * [Generar un fichero PDF a partir de markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#Generar-un-fichero-PDF-a-partir-de-markdown)
+  * [Generar un fichero PDF a partir de markdown](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-0#generar-un-fichero-PDF-a-partir-de-markdown)
 
 # Markdown
 
@@ -35,7 +35,7 @@
 
 ## Tablas
 
-## Generar un fichero PDF a partir de markdown
+## Generar un fichero PDF a partir de Markdown
 
 
 
