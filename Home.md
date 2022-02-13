@@ -39,30 +39,20 @@ Si quieres saber más de mí: [Raquel Galán](https://www.linkedin.com/in/raquel
 |---------|-------|------|------|
 |  **Hardware** |   Intel Core i7 2,9 GHz   |   masOS Mojave Versión 10.14.6  |   8Gb | 
 
+# Frases inspiradoras
+> **La vida es como una cámara** ENFÓCATE solo en lo que es importante *captura los buenos momentos* saca de lo negativo un aprendizaje revelado *y si las cosas no salen como esperabas* **intenta una nueva TOMA** 
 
 # Autora
 
 [Raquel Galán Montes](https://github.com/raquelgalan)
 
-![Autora](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
+![Con mi hermana](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
 
 # Enlaces importantes para la realización de las prácticas
-1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/LTAW/wiki)
 2. [_Visual Studio Code_](https://code.visualstudio.com)
-3. [_Markdown_](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
+3. [_Markdown_](https://github.com/myTeachingURJC/LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
 
 # Licencia
 
-![Licencia](https://github.com/raquelgalan/2020-2021-LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
-
-
-
-
-La página principal deberá incluir los siguientes elementos de Markdown:
-
-* Listas de items V
-* Encabezados al menos a 2 niveles V
-* Imágenes V
-* Enlaces V
-* Texto en negrita y en cursiva V
-* Al menos una tabla V
+![Licencia](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
