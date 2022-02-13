@@ -48,7 +48,7 @@ Si quieres saber más de mí aquí tenéis mi linkedin: [Raquel Galán Montes](h
 
 Otros trabajos: [Raquel Galán Montes](https://github.com/raquelgalan)
 
-![sister](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.png)
+![Autora](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/yo.png)
 
 # Enlaces importantes para la realización de las prácticas
 1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/LTAW/wiki)
