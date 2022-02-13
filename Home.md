@@ -19,7 +19,7 @@ Soy Raquel, estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia. Te
 
 ## Breve CV
 
-Si quieres saber más de mí: [Raquel Galán](https://www.linkedin.com/in/raquel-galán-montes/)
+Si quieres saber más de mí aquí tenéis mi linkedin: [Raquel Galán Montes](https://www.linkedin.com/in/raquel-galán-montes/)
 
 ### Lenguajes de Programación:
 * Ada
@@ -45,7 +45,7 @@ Si quieres saber más de mí: [Raquel Galán](https://www.linkedin.com/in/raquel
 
 # Autora
 
-[Raquel Galán Montes](https://github.com/raquelgalan)
+Otros trabajos: [Raquel Galán Montes](https://github.com/raquelgalan)
 
 ![sister](https://github.com/raquelgalan/LTAW-Practicas/blob/main/P0/wiki/sister.jpg)
 
