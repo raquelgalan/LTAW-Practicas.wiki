@@ -33,7 +33,7 @@ Los módulos que se utilizan explícitamente son:
 
 Por lo que nos los encontramos al principio del código. A continuación, se define en una constante el **puerto 9090** que es en el que escucha el servidor. 
 Se crea el servidor con el módulo **http**, al que se le llama server:  
-``python
+``JavaScript  
 const server = http.createServer();
 ``
 
