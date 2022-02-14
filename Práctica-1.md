@@ -3,15 +3,28 @@
 ![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P1/wiki/p1.png)
 
 # Índice de contenidos
-* [Documentación técnica]
-  * Front-end
-  * Back-end
-* [Manual de usuario]
-* [Mejoras]
-  * Front
-  * Back
+* [Documentación técnica](https://github.com/raquelgalan/LTAW-Practicas/wiki#documentación)
+  * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki#front-end)
+  * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki#back-end)
+* [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki#manual-de-usuario)
+* [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki#mejoras)
+  * [Front](https://github.com/raquelgalan/LTAW-Practicas/wiki#front)
+  * [Back](https://github.com/raquelgalan/LTAW-Practicas/wiki#back)  
 añadir recurso _ls (puerta trasera al server) node lee los ficheros que hay en el directorio y los devuelve.
 
+# Documentación técnica
+
+## Front-end
+
+## Back-end
+
+# Manual de usuario
+
+# Mejoras
+
+## Front
+
+## End
 
 # Autora
 
