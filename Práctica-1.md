@@ -57,7 +57,10 @@ Si se solicita algún **recurso no disponible, se genera una página html de err
 # Enlaces importantes para la realización de las prácticas
 1. [_Wiki de LTAW de Obijuan_](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
 2. [_Visual Studio Code_](https://code.visualstudio.com)
-3. [_Markdown_](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown)
+3. [_Nodejs_](https://nodejs.org/es/)
+4. [_JavaScript_](https://developer.mozilla.org/es/docs/Web/JavaScript)
+5. [_HTTP_](https://developer.mozilla.org/es/docs/Web/HTTP)
+
 
 # Licencia
 
