@@ -4,12 +4,12 @@
 
 # Índice de contenidos
 * [Documentación técnica](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#documentación-técnica)
-  * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki#front-end)
-  * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki#back-end)
-* [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki#manual-de-usuario)
-* [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki#mejoras)
-  * [Front](https://github.com/raquelgalan/LTAW-Practicas/wiki#front)
-  * [Back](https://github.com/raquelgalan/LTAW-Practicas/wiki#back)  
+  * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#front-end)
+  * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1/#back-end)
+* [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1/#manual-de-usuario)
+* [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1/#mejoras)
+  * [Front](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1/#front)
+  * [Back](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1/#back)  
 
 
 
