@@ -3,7 +3,7 @@
 ![portada](https://github.com/raquelgalan/LTAW-Practicas/raw/main/P1/wiki/p1.png)
 
 # Índice de contenidos
-* [Documentación técnica](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#documentación)
+* [Documentación técnica](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#documentación-técnica)
   * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki#front-end)
   * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki#back-end)
 * [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki#manual-de-usuario)
