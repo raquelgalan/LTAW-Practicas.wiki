@@ -33,9 +33,15 @@ Los módulos que se utilizan explícitamente son:
 
 Por lo que nos los encontramos al principio del código. A continuación, se define en una constante el **puerto 9090** que es en el que escucha el servidor. 
 Se crea el servidor con el módulo **http**, al que se le llama server:  
-``http
+```python
+# -- Ejemplo de código en python
+a = 2
+print("Programa en python")
+print(f"La variable a vale {a}")
+```
+```http
 const server = http.createServer(req, res);
-``
+```
 
 Si se solicita algún **recurso no disponible, se genera una página html de error.**
 
