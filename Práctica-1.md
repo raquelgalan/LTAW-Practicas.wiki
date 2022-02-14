@@ -11,8 +11,6 @@
   * [Front](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#front)
   * [Back](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#back)  
 
-
-
 # Documentación técnica
 Nuestro proyecto consiste en crear una aplicación web que sea una tienda on-line.
 Nos vamos a encontrar con:
@@ -35,7 +33,7 @@ Los módulos que se utilizan explícitamente son:
 
 Por lo que nos los encontramos al principio del código. A continuación, se define en una constante el **puerto 9090** que es en el que escucha el servidor. 
 Se crea el servidor con el módulo **http**, al que se le llama server:  
-``nodejs
+``js
 const server = http.createServer();
 ``
 
