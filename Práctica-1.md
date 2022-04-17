@@ -8,7 +8,6 @@
   * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#back-end)
 * [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#manual-de-usuario)
 * [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#mejoras)
-  * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#front-end)
 
 # Documentación técnica
 Nuestro proyecto consiste en crear una aplicación web que sea una tienda on-line.
@@ -19,7 +18,7 @@ Dentro de la carpeta "P1" del repositorio, nos vamos a encontrar con:
 * Un archivo favicon.ico como mejora
 * Carpeta **wiki**, donde se encuentran las imágenes y un archivo **JS** como mejora
 
-La tienda es de ARTE, la cual está dividida en:
+La tienda es de ARTE y está dividida en:
 * el **Front-end**, que es lo que **ve el usuario**
 * el **Back-end**, que es el **servidor web**
 
@@ -67,7 +66,6 @@ localhost:9090
 
 # Mejoras
 
-## Front-end  
 Se han incluido mejoras a nivel de front-end, que corresponden a burbujas en movimiento subiendo por el logo de las diferentes páginas y a personalizar el favicon.
 
 # Autora
