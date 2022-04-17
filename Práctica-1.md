@@ -8,7 +8,7 @@
   * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#back-end)
 * [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#manual-de-usuario)
 * [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#mejoras)
-  * [Front](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#front)
+  * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-1#front-end)
 
 # Documentación técnica
 Nuestro proyecto consiste en crear una aplicación web que sea una tienda on-line.
@@ -48,17 +48,19 @@ Si se solicita algún **recurso no disponible, se genera una página html de err
 
 # Manual de usuario
 Para visitar la tienda de ARTE, hay que seguir los siguientes pasos:
-1. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este url:  
-https://github.com/raquelgalan/LTAW-Practicas.git  
-Se elige dónde guardar los archivos y se abren.
+1. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este [url](https://github.com/raquelgalan/LTAW-Practicas.git ).
+Se elige dónde guardar los archivos.
 2. Se abre la carpeta *P1* y con el botón derecho se selecciona *Open in Integrated Terminal*. También se puede abrir un terminal externo al VSC.  
-Se introduce el comando ```javascript
+Se introduce el comando  
+```javascript
 node tienda.js
 ```  
 3. Se abre un navegador web, se recomienda [Firefox](https://www.mozilla.org/es-ES/firefox/new/), y se introduce la URL de la dirección IP local **127.0.0.1** y el puerto **9090**  
 ```javascript
 127.0.0.1:9090
-``` o ```javascript
+```
+ o 
+```javascript
 localhost:9090
 ```  
 4. ¡¡Ya se puede navegar por la tienda de ARTE!!
