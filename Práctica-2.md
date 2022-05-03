@@ -4,6 +4,70 @@
 
 # Índice de contenidos
 
+* [Documentación técnica](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-2#documentación-técnica)
+  * [Front-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-2#front-end)
+  * [Back-end](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-2#back-end)
+* [Manual de usuario](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-2#manual-de-usuario)
+* [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-2#mejoras)
+
+# Documentación técnica
+Nuestro proyecto consiste en crear una aplicación web que sea una tienda on-line.
+Dentro de la carpeta "P1" del repositorio, nos vamos a encontrar con:
+* Archivos **HTML**
+* Archivos **CSS**
+* Un archivo **JS**
+* Un archivo favicon.ico como mejora
+* Carpeta **wiki**, donde se encuentran las imágenes y un archivo **JS** como mejora
+
+La tienda es de ARTE y está dividida en:
+* el **Front-end**, que es lo que **ve el usuario**
+* el **Back-end**, que es el **servidor web**
+
+## Front-end
+La parte de la tienda que **ve el usuario** la constituye el diseño y los gráficos. Está formada por una página principal (tienda.js) y 4 páginas estáticas, en HTML y CSS de cada uno de los 3 artículos de la web de ARTE, además de la página de error. Desde la página de cada artículo y desde la página de error se puede volver a la principal principal. Se ha añadido como mejora una página JavaScript.
+
+## Back-end
+El **servidor web** se ha implementado utilizando el entorno **[nodejs](https://nodejs.org/es/)**.  
+La página principal (tienda.js) se aloja en el servidor web, e interactúa con el Front-end. El código de la página principal contiene:
+
+1. Los módulos a importar:
+* **http**
+* **fs**
+* **url** (Se añade el recurso url)  
+
+2. La constante del **puerto 9090** que es en el que escucha el servidor. 
+3. Se crea el servidor con el módulo **http**, al que se le llama **server**:  
+
+```javascript
+const server = http.createServer(req, res);
+```
+4. Se activa el servidor para escuchar las peticiones.
+El servidor sirve correctamente archivos html, css, javascript imágenes y gifs.
+
+Si se solicita algún **recurso no disponible, se genera una página html de error.**
+
+# Manual de usuario
+Para visitar la tienda de ARTE, hay que seguir los siguientes pasos:
+1. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este [url](https://github.com/raquelgalan/LTAW-Practicas.git ).
+Se elige dónde guardar los archivos.
+2. Se abre la carpeta *P1* y con el botón derecho se selecciona *Open in Integrated Terminal*. También se puede abrir un terminal externo al VSC.  
+Se introduce el comando  
+```javascript
+node tienda.js
+```  
+3. Se abre un navegador web, se recomienda [Firefox](https://www.mozilla.org/es-ES/firefox/new/), y se introduce la URL de la dirección IP local **127.0.0.1** y el puerto **9090**  
+```javascript
+127.0.0.1:9090
+```
+ o 
+```javascript
+localhost:9090
+```  
+4. ¡¡Ya se puede navegar por la tienda de ARTE!!
+
+# Mejoras
+
+
 # Autora
 
 [Raquel Galán Montes](https://github.com/raquelgalan)
