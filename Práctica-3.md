@@ -8,14 +8,25 @@
 * [Mejoras](https://github.com/raquelgalan/LTAW-Practicas/wiki/Práctica-3#mejoras)
 
 # Documentación técnica
-Nuestro proyecto consiste en crear una 
+Nuestro proyecto consiste en crear un chat. 
 
 # Manual de usuario
 Para visitar el chat, hay que seguir los siguientes pasos:
-1. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este [url](https://github.com/raquelgalan/LTAW-Practicas.git ).
+1. Instalar las dependencias: Ejecutar el comando: 
+```javascript
+$ npm install
+``` 
+2. Arrancar el programa: Ejecutar este comando:
+```javascript
+$ npm start
+``` 
+3. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este [url](https://github.com/raquelgalan/LTAW-Practicas.git ).
 Se elige dónde guardar los archivos.
-2. Instalar las dependencias: Ejecutar el comando npm install
-3. Arrancar el programa: Ejecutar este comando npm start
+2. Se abre la carpeta *P3* y con el botón derecho se selecciona *Open in Integrated Terminal*. También se puede abrir un terminal externo al VSC.  
+Para lanzar el servidor se introduce el comando:  
+```javascript
+node server.js 
+```  
 
 # Autora
 
