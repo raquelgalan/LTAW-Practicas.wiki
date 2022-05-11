@@ -22,11 +22,21 @@ $ npm start
 ``` 
 3. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este [url](https://github.com/raquelgalan/LTAW-Practicas.git ).
 Se elige dónde guardar los archivos.
-2. Se abre la carpeta *P3* y con el botón derecho se selecciona *Open in Integrated Terminal*. También se puede abrir un terminal externo al VSC.  
+4. Se abre la carpeta *P3* y con el botón derecho se selecciona *Open in Integrated Terminal*. También se puede abrir un terminal externo al VSC.  
 Para lanzar el servidor se introduce el comando:  
 ```javascript
 node server.js 
 ```  
+5. Se abre un navegador web, se recomienda [Firefox](https://www.mozilla.org/es-ES/firefox/new/), y se introduce la URL de la dirección IP local **127.0.0.1** y el puerto **9090**  
+```javascript
+127.0.0.1:9090
+```
+ o 
+```javascript
+localhost:9090
+```  
+4. ¡¡Ya se puede chatear!!
+
 
 # Autora
 
