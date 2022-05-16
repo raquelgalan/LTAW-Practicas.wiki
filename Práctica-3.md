@@ -20,6 +20,10 @@ $ npm install
 ```javascript
 $ npm start
 ``` 
+3. Instalar la biblioteca Socket.io para implementar el Chat utilizando websockets
+```javascript
+$ npm i socket.io
+``` 
 3. Desde **Visual Studio Code** se accede al botón *Source Control* de la barra lateral izquierda y de ahí se selecciona el botón azul que aparece llamado *Clone Repository*. Se añade este [url](https://github.com/raquelgalan/LTAW-Practicas.git ).
 Se elige dónde guardar los archivos.
 4. Se abre la carpeta *P3* y con el botón derecho se selecciona *Open in Integrated Terminal*. También se puede abrir un terminal externo al VSC.  
