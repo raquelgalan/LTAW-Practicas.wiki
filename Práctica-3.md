@@ -40,11 +40,11 @@ La página se compone por texto y una pantalla de visualización en la que se in
 4.1. Comunes a todos los clientes (io.send(mensaje))
 4.2. No comunes a todos los clientes, los comandos (socket.send(mensaje))
 4.2.1 Los comandos utilizados son los siguientes:
-* /help
-* /list
-* /hello
-* /date
-* /otros <- Incorrecto
+> * /help
+> * /list
+> * /hello
+> * /date
+> * /otros <- Incorrecto
 
 
 # Manual de usuario
