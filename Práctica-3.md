@@ -14,10 +14,10 @@ Los ficheros usados son:
 * package-lock.json -> Con las dependencias del programa.
 * package.json -> Con la información principal del programa.
 * Chat_server.js -> Servidor web.
-* * Public -> Dentro de esta carpeta están las páginas estáticas.
-* * Chat_client.js -> Programa del cliente-navegador.
-* * chat.css -> Con la hoja de estilos.
-* * chat.html -> Es la página del chat.
+ > * Public -> Dentro de esta carpeta están las páginas estáticas.
+ > > * Chat_client.js -> Programa del cliente-navegador.
+ > > * chat.css -> Con la hoja de estilos.
+> >  * chat.html -> Es la página del chat.
 
 ## Front end
 Está formado por páginas estáticas las cuales están en la carpeta public.
